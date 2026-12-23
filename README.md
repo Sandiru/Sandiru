@@ -2,7 +2,7 @@
 
 Software engineer who likes building things that work well behind the scenes: backends, data pipelines and the odd AI side project that gets a bit out of hand.
 
-- 🎓 B.Sc. (Hons) in Computer Science, specialisation in Artificial Intelligence, University of Kelaniya
+- 🎓 B.Sc. (Hons) in Computer Science, specializing in Artificial Intelligence, at the University of Kelaniya
 - 🌱 Always tinkering with machine learning, LLMs and data
 
 ### Things I've been working on
