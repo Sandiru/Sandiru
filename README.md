@@ -1,15 +1,33 @@
-🚀 About Me
+## Hey, I'm Sandiru 👋
 
-Hi there! 👋 I'm a passionate software developer with experience in programming languages,tools,frameworks,libraries and AI/ML projects. I enjoy building scalable applications and exploring new technologies.
+Software engineer who likes building things that work well behind the scenes: backends, data pipelines and the odd AI side project that gets a bit out of hand.
 
-💡 What I'm Working On
+- 🎓 Studied Computer Science (AI) at the University of Kelaniya
+- 🌱 Always tinkering with machine learning, LLMs and data
 
-Developing AI-powered applications
-Building smart solutions
-Exploring Machine Learning and AI for Smart Automation 
+### Things I've been working on
 
-📫 How to Reach Me
+- **An AI research assistant** for the Colombo Stock Exchange that reads company reports and answers questions with sources
+- **Neural Transit**, my final-year project: forecasting bus crowds in Sri Lanka and helping crews act on passenger feedback
 
-📧 ssandiru@gmail.com
+### Tools I work with
 
-💼 https://www.linkedin.com/in/sandiru-samarakoon-74a8b92a3
+**Languages**
+
+[![Languages](https://skillicons.dev/icons?i=py,ts,js,go,java,c,cpp)](https://skillicons.dev)
+
+**Frameworks & AI**
+
+[![Frameworks and AI](https://skillicons.dev/icons?i=nodejs,nestjs,fastapi,react,nextjs,tailwind,tensorflow,pytorch,sklearn)](https://skillicons.dev)
+
+**Data**
+
+[![Data](https://skillicons.dev/icons?i=postgres,mysql,redis,kafka,prisma)](https://skillicons.dev)
+
+**Cloud & DevOps**
+
+[![Cloud and DevOps](https://skillicons.dev/icons?i=docker,kubernetes,gcp,aws,firebase,githubactions,linux,git)](https://skillicons.dev)
+
+### Say hi
+
+📧 [ssandiru@gmail.com](mailto:ssandiru@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/sandiru-samarakoon-74a8b92a3/)
